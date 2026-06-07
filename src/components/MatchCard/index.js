@@ -4,7 +4,7 @@ import './index.css'
 const MatchCard = props => {
   const {matchDetails} = props
   const {competingTeam, competingTeamLogo, result, matchStatus} = matchDetails
-  
+
   const statusClassName = matchStatus === 'Won' ? 'status-won' : 'status-lost'
 
   return (

@@ -38,10 +38,12 @@ class TeamMatches extends Component {
 
     const response = await fetch(`${teamMatchesApiUrl}${id}`)
     const fetchedData = await response.json()
-    
+
     const formattedData = {
       teamBannerUrl: fetchedData.team_banner_url,
-      latestMatchDetails: this.getFormattedMatchDetails(fetchedData.latest_match_details),
+      latestMatchDetails: this.getFormattedMatchDetails(
+        fetchedData.latest_match_details,
+      ),
       recentMatches: fetchedData.recent_matches.map(eachMatch =>
         this.getFormattedMatchDetails(eachMatch),
       ),
@@ -68,7 +70,7 @@ class TeamMatches extends Component {
   }
 
   renderLoader = () => (
-    <div testid="loader" className="loader-container">
+    <div data-testid="loader" className="loader-container">
       <Loader type="Oval" color="#ffffff" height={50} width={50} />
     </div>
   )
