@@ -1,0 +1,40 @@
+/* Write your CSS here */
+.team-matches-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-size: cover;
+  padding: 20px;
+}
+
+.rcb {
+  background-image: linear-gradient(to bottom, #a4261d, #0f172a);
+}
+.kkr {
+  background-image: linear-gradient(to bottom, #5755a7, #0f172a);
+}
+.kxp {
+  background-image: linear-gradient(to bottom, #d91c1f, #0f172a);
+}
+.csk {
+  background-image: linear-gradient(to bottom, #f7db00, #0f172a);
+}
+.rr {
+  background-image: linear-gradient(to bottom, #da237b, #0f172a);
+}
+.mi {
+  background-image: linear-gradient(to bottom, #13418b, #0f172a);
+}
+.srh {
+  background-image: linear-gradient(to bottom, #f26d22, #0f172a);
+}
+.dc {
+  background-image: linear-gradient(to bottom, #4f5db0, #0f172a);
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
